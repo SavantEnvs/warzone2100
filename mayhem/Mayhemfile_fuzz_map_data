@@ -1,0 +1,9 @@
+project: savantenvs/warzone2100
+target: fuzz_map_data
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_map_data/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_map_data
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,9 @@
+project: savantenvs/warzone2100
+target: fuzz_vp9_bitstream
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_vp9_bitstream/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_vp9_bitstream
+    libfuzzer: true
+    timeout: 10

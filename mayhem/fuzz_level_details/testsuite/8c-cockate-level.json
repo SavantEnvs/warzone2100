@@ -1,0 +1,11 @@
+{
+    "name": "8c-cockate",
+    "type": "skirmish",
+    "players": 8,
+    "tileset": "arizona",
+    "author": {
+        "name": "fuzz"
+    },
+    "spdx-license-id": "CC0-1.0",
+    "created-date": "2020-01-01"
+}

@@ -1,0 +1,11 @@
+{
+    "name": "2c-startup",
+    "type": "skirmish",
+    "players": 2,
+    "tileset": "arizona",
+    "author": {
+        "name": "fuzz"
+    },
+    "spdx-license-id": "CC0-1.0",
+    "created-date": "2020-01-01"
+}
